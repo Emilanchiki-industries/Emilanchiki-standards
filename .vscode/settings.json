@@ -1,0 +1,8 @@
+{
+    "gitCommitMessageEditor.intelliSense.completion.scopes": [
+        {
+            "scope": "standard",
+            "description": "Standard regarding code"
+        }
+    ]
+}
